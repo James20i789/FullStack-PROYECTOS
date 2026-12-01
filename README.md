@@ -2,14 +2,6 @@
 
 Sistema de restaurante para registrar pedidos por mesa, descontar existencias del menú y calcular el total con IGV. El repositorio contiene la API en Java, la lógica de pedidos en Oracle PL/SQL y los servicios e interceptores que conectan Angular con la API.
 
-## HECHO POR James Rios
-
-- **Usuario y perfil de GitHub** · [@James20i789](https://github.com/James20i789)
-- **Biografía pública** · Programador en desarrollo
-- **Redes enlazadas en el perfil** · [Instagram](https://www.instagram.com/jamechouu.rs__/) y [Facebook](https://web.facebook.com/james.alfredo.3979489/)
-
-© 2026 James Rios (James20i789).
-
 ## Estructura del repositorio
 
 | Ruta | Contenido |
@@ -148,3 +140,14 @@ La carpeta `frontend` contiene tres archivos para incorporar a una aplicación A
 | [`error.interceptor.ts`](restaurante_fullstack/frontend/src/app/interceptors/error.interceptor.ts) | Usa el mensaje de la API cuando está disponible y ofrece mensajes específicos para HTTP `401` y `403`. |
 
 En la aplicación anfitriona, registra ambos interceptores con `provideHttpClient(withInterceptors([jwtInterceptor, errorInterceptor]))`. El flujo de inicio de sesión de esa aplicación debe guardar el `token` bajo la clave `jwt_token`. Ajusta la URL de `PedidoService` al host y puerto del backend.
+
+## Hecho por
+
+**James Rios** · [@James20i789 en GitHub](https://github.com/James20i789)
+<a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios"></a>
+
+© 2026 James Rios · Desarrollo del tablero CMI
+
+- **Usuario y perfil de GitHub** · [@James20i789](https://github.com/James20i789)
+- **Biografía pública** · Programador en desarrollo
+- **Redes enlazadas en el perfil** · [Instagram](https://www.instagram.com/jamechouu.rs__/) y [Facebook](https://web.facebook.com/james.alfredo.3979489/)
