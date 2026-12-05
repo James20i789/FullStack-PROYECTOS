@@ -141,13 +141,20 @@ La carpeta `frontend` contiene tres archivos para incorporar a una aplicación A
 
 En la aplicación anfitriona, registra ambos interceptores con `provideHttpClient(withInterceptors([jwtInterceptor, errorInterceptor]))`. El flujo de inicio de sesión de esa aplicación debe guardar el `token` bajo la clave `jwt_token`. Ajusta la URL de `PedidoService` al host y puerto del backend.
 
-## Hecho por
+## AUTOR DEL REPOSITORIO
 
-© 2026 **James Rios** · [@James20i789 en GitHub](https://github.com/James20i789)  · Desarrollo del Restaurante - FULL STACK PROCESS
+<table>
+  <tr>
+    <td align="center" valign="middle" width="120">
+      <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="92" height="92" alt="Avatar de James Rios"></a>
+    </td>
+    <td valign="middle">
+      <strong><code> JamesRios</code></strong><br>
+     Programador en formación <strong> | Desarrollo del Restaurante - FULL STACK PROCESS</strong>.
+      <br><br>
+      <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
+    </td>
+  </tr>
+</table>
 
-
-<a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios"></a>
-
-- **Usuario y perfil de GitHub** · [@James20i789](https://github.com/James20i789)
-- **Biografía pública** · Programador en desarrollo
-- **Redes enlazadas en el perfil** · [Instagram](https://www.instagram.com/jamechouu.rs__/) y [Facebook](https://web.facebook.com/james.alfredo.3979489/)
+<sub>© 2026 James Rios</sub>
